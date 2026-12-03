@@ -272,6 +272,7 @@ section[id] { scroll-margin-top: 88px; }
 .download { display: grid; grid-template-columns: 1.15fr .85fr; gap: 45px; align-items: center; padding-block: 81px 66px; }
 .download h2 span { color: var(--hot); }
 .download-copy p { margin-top: 18px; max-width: 29em; }
+.release-boxes { display: grid; gap: 12px; }
 .release-box { background: #f3e7db; border: 1px solid #e4d5c6; padding: 27px; border-radius: 20px; }
 .release-box .release-state { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; margin-bottom: 12px; color: #6f4a3a; }
 .release-box h3 { font-size: 25px; font-weight: 780; letter-spacing: -.04em; }

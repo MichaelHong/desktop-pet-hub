@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf6ee">
-  <meta name="description" content="桌宠 Hub 是为 macOS 制作的桌面伙伴。认识栗团、小榛和珊瑚红猫，在浏览器里试玩，关注客户端发布。">
+  <meta name="description" content="桌宠 Hub 的桌面伙伴。认识栗团、小榛和珊瑚红猫，在浏览器里试玩，查看 Windows 和 macOS 下载。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="桌宠 Hub · 给桌面添个伴">
   <meta property="og:description" content="给栗团摸摸头，陪珊瑚红猫敲键盘，或给小榛扔个球。">
@@ -27,14 +27,14 @@
         <a href="#pets">认识它们</a>
         <a href="#play">互动试玩</a>
       </nav>
-      <a class="button button-nav" href="#download">macOS 版本 <span aria-hidden="true">↗</span></a>
+      <a class="button button-nav" href="#download">下载桌宠 Hub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero wrap" aria-labelledby="intro">
       <div class="hero-copy">
-        <p class="edition"><span></span> 为 macOS 制作的桌宠</p>
+        <p class="edition"><span></span> Windows 和 macOS 桌宠</p>
         <h1 id="intro">给桌面<br><em>添个伴<span>。</span></em></h1>
         <p class="lead">今天找谁陪你上班？<br>散步的橘猫、冷脸的小狗，还有敲键盘的珊瑚红猫。</p>
         <div class="hero-actions">
@@ -148,11 +148,19 @@
         <h2 id="download-title">一个 Hub。<br><span>还有新朋友会来。</span></h2>
         <p>在桌宠 Hub 里加载、切换和收起宠物。后续新桌宠和皮肤，从客户端内的「检查新宠物」更新。</p>
       </div>
-      <div class="release-box">
-        <p class="release-state" id="release-state"><span></span> 首发安装包准备中</p>
-        <h3>桌宠 Hub for Mac</h3>
-        <p>macOS 12+ · 栗团免费</p>
-        <a class="button button-dark" id="release-link" href="https://github.com/MichaelHong/desktop-pet-hub/releases">查看 GitHub 发布页 <span aria-hidden="true">↗</span></a>
+      <div class="release-boxes" aria-label="按操作系统下载">
+        <div class="release-box" data-platform="windows">
+          <p class="release-state"><span></span> 首发安装包准备中</p>
+          <h3>Windows 版</h3>
+          <p>Windows 10 / 11 · x64</p>
+          <a class="button button-dark" href="https://github.com/MichaelHong/desktop-pet-hub/releases">查看 Windows 发布 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="release-box" data-platform="macos">
+          <p class="release-state"><span></span> 首发安装包准备中</p>
+          <h3>macOS 版</h3>
+          <p>macOS 12+ · Apple 芯片和 Intel</p>
+          <a class="button button-dark" href="https://github.com/MichaelHong/desktop-pet-hub/releases">查看 macOS 发布 <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -161,7 +169,7 @@
       <div class="faq-items">
         <details>
           <summary>下载一次就可以了吗？</summary>
-          <p>首次从 GitHub Releases 下载 macOS 客户端。以后用客户端内的「检查新宠物」获取新角色和皮肤。</p>
+          <p>首次从 GitHub Releases 下载对应操作系统的客户端。以后用客户端内的「检查新宠物」获取新角色和皮肤。</p>
         </details>
         <details>
           <summary>哪些桌宠免费？</summary>
@@ -169,7 +177,7 @@
         </details>
         <details>
           <summary>珊瑚红猫会记录我打的字吗？</summary>
-          <p>网页版只在试玩输入框里读取敲键节奏。Mac 版的跟随打字需要你开启系统输入监控，动画在本机运行，输入内容不保存、不上传。</p>
+          <p>网页版只在试玩输入框读取敲键节奏。桌面版的跟随打字在本机运行，Mac 版需要开启系统输入监控，Windows 版可在桌宠菜单开启。输入内容不保存、不上传。</p>
         </details>
       </div>
     </section>

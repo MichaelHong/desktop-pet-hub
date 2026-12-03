@@ -299,17 +299,23 @@ async function checkRelease() {
     const release = await response.json();
     if (release.draft || release.prerelease || !Array.isArray(release.assets) ||
         typeof release.tag_name !== "string") return;
-    const zip = release.assets.find((item) =>
-      /^DesktopPetHub-\d+\.\d+\.\d+-macOS-universal\.zip$/.test(item.name) &&
-      typeof item.browser_download_url === "string" &&
-      item.browser_download_url.startsWith("https://github.com/" + repository + "/releases/download/"));
-    if (!zip) return;
-    const status = document.querySelector("#release-state");
-    status.classList.add("ready");
-    status.lastChild.textContent = " " + release.tag_name + " 已发布";
-    const link = document.querySelector("#release-link");
-    link.href = zip.browser_download_url;
-    link.firstChild.nodeValue = "下载 macOS 版 ";
+    const version = release.tag_name.replace(/^v/, "");
+    if (!/^\d+\.\d+\.\d+$/.test(version)) return;
+    for (const [platform, suffix, label] of [
+      ["windows", "Windows-x64.exe", "Windows"],
+      ["macos", "macOS-universal.zip", "macOS"],
+    ]) {
+      const asset = release.assets.find(item => item.name === "DesktopPetHub-" + version + "-" + suffix &&
+        item.browser_download_url === "https://github.com/" + repository + "/releases/download/" + release.tag_name + "/" + item.name);
+      if (!asset) continue;
+      const panel = document.querySelector('[data-platform="' + platform + '"]');
+      const status = panel.querySelector(".release-state");
+      status.classList.add("ready");
+      status.lastChild.textContent = " " + release.tag_name + " 已发布";
+      const link = panel.querySelector("a");
+      link.href = asset.browser_download_url;
+      link.firstChild.nodeValue = "下载 " + label + " 版 ";
+    }
   } catch {
     // The release page link still works if the GitHub API is unavailable.
   }
