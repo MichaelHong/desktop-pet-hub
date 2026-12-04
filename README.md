@@ -13,12 +13,16 @@ Desktop Pet Hub lets you load, switch, and put away desktop companions on Window
 
 ## 下载与安装 / Download and install
 
-[桌宠 Hub v0.1.1 公开测试版 / Desktop Pet Hub v0.1.1 public beta](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.1)
+[桌宠 Hub v0.1.2 公开测试版 / Desktop Pet Hub v0.1.2 public beta](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.2)
 
 | 系统 / Platform | 下载 / Download |
 | --- | --- |
-| Windows 10 / 11 x64 | [Windows 安装程序 / Windows installer (.exe)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.1/DesktopPetHub-0.1.1-Windows-x64.exe) |
-| macOS 12+ · Apple 芯片及 Intel | [macOS 通用版 / macOS Universal (.zip)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.1/DesktopPetHub-0.1.1-macOS-universal.zip) |
+| Windows 10 / 11 x64 | [Windows 安装程序 / Windows installer (.exe)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-Windows-x64.exe) |
+| macOS 12+ · Apple 芯片及 Intel | [macOS 通用版 / macOS Universal (.zip)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-macOS-universal.zip) |
+
+右键点击桌宠可打开菜单。不支持的功能会置灰。在「设置与管理 → 面板字号」中可选 18、20 或 24 px。
+
+Right-click a pet to open its menu. Unavailable actions are greyed out. In **Settings → Text size**, choose 18, 20, or 24 px.
 
 ### 中文
 
