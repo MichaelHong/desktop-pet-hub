@@ -2,7 +2,8 @@
   "schema": 1,
   "pets": [
     {"id":"lituan","name":"栗团","description":"像素橘猫，在桌面散步、打盹，也喜欢被摸。","engine":"lituan","access":"free","revision":1},
-    {"id":"xiaozhen","name":"小榛","description":"冷脸的小腊肠犬，会摇尾巴，也会追你扔的小球。","engine":"xiaozhen","access":"paid","revision":1},
-    {"id":"coral","name":"珊瑚红猫","description":"一脸淡定的键盘搭子，会跟着你的节奏敲爪。","engine":"coral","access":"paid","revision":1}
+    {"id":"blackcat","name":"莓果粉猫","description":"青柠绿眼睛跟着光标转，陪你敲键盘，按下的键位会亮起。","engine":"blackcat","access":"free","revision":1},
+    {"id":"coral","name":"大橘猫","description":"一脸淡定的键盘搭子，会跟着你的节奏敲爪。","engine":"coral","access":"free","revision":1},
+    {"id":"xiaozhen","name":"小榛","description":"冷脸的小腊肠犬，会摇尾巴，也会追你扔的小球。","engine":"xiaozhen","access":"free","revision":1}
   ]
 }

@@ -317,7 +317,7 @@ async function checkRelease() {
       link.firstChild.nodeValue = "下载 " + label + " 版 ";
     }
   } catch {
-    // The release page link still works if the GitHub API is unavailable.
+    // Keep the bundled download links if the GitHub API is unavailable.
   }
 }
 void checkRelease();
