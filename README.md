@@ -2,34 +2,42 @@
 
 [English](README.en.md)
 
-几喔是一款 Windows 和 macOS 桌宠应用。打开应用，选一只桌宠陪你敲键盘、放空或玩一会儿。
+几喔是 Windows 和 macOS 上的免费桌宠应用。想找个搭子一起打字，摸摸猫头，或者给小狗扔个球，打开几喔选一只就行。六只桌宠和内置皮肤都可以免费使用。
 
-## 认识跳豆和卷卷
+## 下载 v0.1.3 公开测试版
 
-| 角色 | 介绍 |
+| 你的电脑 | 下载文件 |
 | --- | --- |
-| 跳豆 | 小小一只，打字全靠蹦。 |
-| 卷卷 | 一身卷毛，一脸悠闲。 |
+| Windows 10 或 11，x64 | [Windows 安装程序（.exe）](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.3/DesktopPetHub-0.1.3-Windows-x64.exe) |
+| macOS 12 或更新版本，Apple 芯片或 Intel | [macOS 通用版（.zip）](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.3/DesktopPetHub-0.1.3-macOS-universal.zip) |
 
-跳豆和卷卷会在新版中登场。当前的公开测试包是 v0.1.2，内置栗团、莓果粉猫、大橘猫和小榛。
+## 认识六只桌宠
 
-## 下载公开测试版
-
-| 系统 | 下载 |
+| 桌宠 | 它会做什么 |
 | --- | --- |
-| Windows 10 或 11 x64 | [Windows 安装程序（.exe）](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-Windows-x64.exe) |
-| macOS 12 及以上，Apple 芯片和 Intel 芯片 | [macOS 通用版（.zip）](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-macOS-universal.zip) |
+| 跳豆 Hoppi | 小小一只，打字全靠蹦。你用鼠标时，它会翻到鼠标上，脚下一滑又努力站稳。敲键时，它翻回键盘。 |
+| 莓果粉猫 | 青柠绿眼睛跟着光标转。你按下的键会亮起来，摸摸头还会喵一声。 |
+| 大橘猫 | 一边敲键盘，一边用爪子去够鼠标。困了会放下尾巴打盹。 |
+| 卷卷 Curly | 一身卷毛，一脸悠闲。你打字时它跟着敲，你停下，它就翘着腿歇一会儿。 |
+| 栗团 | 一只会在桌面上散步的像素橘猫。它喜欢打盹，也喜欢被摸头。 |
+| 小榛 | 一只看起来很酷的小腊肠犬。把玩具扔出去，它会追过去，开心时就摇尾巴。 |
 
-1. Windows 版打开下载的安装程序，安装后从桌面或开始菜单打开 **Desktop Pet Hub**。
-2. macOS 版解压下载的 ZIP，把「桌宠 Hub.app」拖进「应用程序」后打开。
-3. 选一只桌宠，点击「加载」。想在 Mac 上体验跟打，可按应用提示开启「输入监控」，然后重开应用。
+## 安装与开始
 
-右键点击桌宠可打开菜单。「设置与管理 → 面板字号」提供 18、20 和 24 px 三档。
+1. **Windows**。双击下载的 `.exe`，按向导安装，再从开始菜单打开 **rimkin**。
+2. **macOS**。解压 ZIP，把「几喔.app」拖进「应用程序」，再打开。
+3. 在几喔里选一只桌宠，点「加载」。右键点击桌宠可以调声音、换支持的皮肤或暂时收起。需要更大的菜单文字，可以在「设置与管理 → 面板字号」选择特大。
 
-[查看 v0.1.2 发布说明](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.2)
+Windows 测试安装包未加发布者数字签名，macOS 测试包使用临时签名，尚未通过 Apple 公证。首次打开时，系统可能提示无法验证发布者。
 
-## 大橘猫的皮肤
+## 跟打与输入监控
 
-| 焦糖布丁 | 锦鲤三花 |
-| --- | --- |
-| ![焦糖布丁的待机和够鼠标姿势](docs/assets/coral-pudding-preview.jpg) | ![锦鲤三花皮肤的够鼠标姿势](docs/assets/coral-koi-preview.jpg) |
+在几喔开启「键盘互动」。macOS 会提示授权「系统设置 → 隐私与安全性 → 输入监控」里的「几喔」。授权后重新打开应用，再加载支持跟打的桌宠。权限由几喔统一管理。
+
+按键在本机用于触发动效，例如敲键、亮键和弹出字母。跟打功能不保存或上传输入内容。
+
+## 版本更新与反馈
+
+[查看发布说明](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.3)
+
+遇到问题时，请附上系统版本、几喔版本、桌宠名字和复现步骤。[反馈问题](https://github.com/MichaelHong/desktop-pet-hub/issues/new)

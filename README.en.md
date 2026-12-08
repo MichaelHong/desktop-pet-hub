@@ -2,34 +2,42 @@
 
 [简体中文](README.md)
 
-rimkin brings desktop pets to Windows and macOS. Pick a companion to type with, unwind with, or play with while you work.
+rimkin is a free desktop pet app for Windows and macOS. Pick a companion to type with, pet a cat, or throw a toy for a dog. All six pets and their bundled skins are free.
 
-## Meet Hoppi and Curly
+## Download the v0.1.3 public beta
 
-| Pet | About |
+| Your computer | Download |
 | --- | --- |
-| Hoppi | Tiny mouse. Types one hop at a time. |
-| Curly | All curls. No rush. |
+| Windows 10 or 11, x64 | [Windows installer (.exe)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.3/DesktopPetHub-0.1.3-Windows-x64.exe) |
+| macOS 12 or later, Apple silicon or Intel | [macOS universal build (.zip)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.3/DesktopPetHub-0.1.3-macOS-universal.zip) |
 
-Hoppi and Curly will arrive in an upcoming build. The current public beta, v0.1.2, includes Lituan, Berry Cat, Ginger Cat, and Xiaozhen.
+## Meet the six pets
 
-## Download the public beta
-
-| Platform | Download |
+| Pet | What they do |
 | --- | --- |
-| Windows 10 or 11 x64 | [Windows installer (.exe)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-Windows-x64.exe) |
-| macOS 12 and later, Apple silicon and Intel | [macOS Universal (.zip)](https://github.com/MichaelHong/desktop-pet-hub/releases/download/v0.1.2/DesktopPetHub-0.1.2-macOS-universal.zip) |
+| Hoppi | Tiny mouse. Types one hop at a time. Move your mouse and Hoppi flips onto it and scrambles to keep his balance. Press a key and he flips back. |
+| Berry Cat | Those lime-green eyes follow your pointer. Press a key to light it up, or pet the cat for a meow. |
+| Ginger Cat | Types along and reaches for the mouse. When it gets sleepy, its tail drops and it dozes off. |
+| Curly | All curls. No rush. Curly types when you do, then crosses a leg and takes a break when you stop. |
+| Lituan | A pixel cat who strolls around your desktop, takes naps, and likes head scratches. |
+| Xiaozhen | A cool little dachshund who chases toys you throw and wags when excited. |
 
-1. On Windows, run the installer and launch **Desktop Pet Hub** from the desktop or Start menu.
-2. On macOS, unzip the download, move the app to **Applications**, and open it.
-3. Choose a pet and load it. To try typing interaction on macOS, grant **Input Monitoring** when prompted, then reopen the app.
+## Install and get started
 
-Right-click a pet to open its menu. **Settings → Text size** offers 18, 20, and 24 px options.
+1. **Windows**. Run the downloaded `.exe`, follow the installer, then open **rimkin** from the Start menu.
+2. **macOS**. Unzip the download, drag **几喔.app** into **Applications**, and open it.
+3. Pick a pet and select **Load** (`加载`). Right-click a pet to adjust sound, change an available skin, or hide it. For bigger menu text, choose **Extra Large** under **Settings → Text size**.
 
-[Read the v0.1.2 release notes](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.2)
+The Windows test installer is unsigned. The macOS test build is ad hoc signed and has yet to be notarized by Apple. Your operating system may report that it cannot verify the publisher when you first open the app.
 
-## Ginger Cat skins
+## Typing interaction and Input Monitoring
 
-| Caramel Pudding | Koi Calico |
-| --- | --- |
-| ![Caramel Pudding resting and reaching for the mouse](docs/assets/coral-pudding-preview.jpg) | ![Koi Calico reaching for the mouse](docs/assets/coral-koi-preview.jpg) |
+Turn on keyboard interaction in rimkin. On macOS, go to **System Settings → Privacy & Security → Input Monitoring** and allow **几喔**. Reopen the app, then load a pet that types along. rimkin manages the permission for its pets.
+
+Keystrokes are processed locally to animate paws, light up keys, and show floating letters. The typing feature does not store or upload what you type.
+
+## Release notes and feedback
+
+[Read the release notes](https://github.com/MichaelHong/desktop-pet-hub/releases/tag/v0.1.3)
+
+When reporting a problem, please include your operating system, rimkin version, pet name, and steps to reproduce it. [Report an issue](https://github.com/MichaelHong/desktop-pet-hub/issues/new)
