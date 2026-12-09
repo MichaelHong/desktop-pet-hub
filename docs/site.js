@@ -1,6 +1,11 @@
 "use strict";
 
 const pets = {
+  berry: {
+    name: "莓果粉猫 Berry Cat",
+    caption: "你的甜甜桌面小伙伴。",
+    size: [462, 461],
+  },
   lituan: {
     name: "栗团",
     caption: "摸摸头，就会开心。",
@@ -33,9 +38,11 @@ const pets = {
   }
 };
 
-const asset = (pet, demo = false) => pet === "coral"
-  ? "assets/moo" + (demo ? "-demo.webp" : ".png")
-  : "assets/" + pet + (demo ? "-demo" : "") + ".webp";
+function asset(pet, demo = false) {
+  if (pet === "berry") return "assets/berry-cat.png";
+  if (pet === "coral") return demo ? "assets/moo-demo.webp" : "assets/moo.png";
+  return "assets/" + pet + (demo ? "-demo" : "") + ".webp";
+}
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const sheetCache = new Map();
 
@@ -83,6 +90,7 @@ class Sprite {
   }
 
   async play(frames, held = 0) {
+    if (!frames?.length) return;
     const serial = ++this.run;
     clearTimeout(this.timer);
     const pet = this.pet;
@@ -114,9 +122,10 @@ class Sprite {
 }
 
 const hero = document.querySelector(".hero-scene");
-const heroSprite = new Sprite(document.querySelector("#hero-actor"), "coral");
+const heroSprite = new Sprite(document.querySelector("#hero-actor"), hero.dataset.pet);
 const heroPicks = Array.from(document.querySelectorAll("[data-hero]"));
 const heroAction = document.querySelector("#hero-action");
+const heroProfile = document.querySelector("#hero-profile");
 
 function pressed(buttons, field, pet) {
   for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset[field] === pet));
@@ -131,7 +140,9 @@ for (const button of heroPicks) {
     pressed(heroPicks, "hero", pet);
     document.querySelector("#cover-label").textContent = pets[pet].name;
     document.querySelector("#cover-caption").textContent = pets[pet].caption;
-    heroAction.firstChild.nodeValue = pets[pet].action + " ";
+    heroProfile.hidden = pet !== "berry";
+    heroAction.hidden = pet === "berry";
+    if (pets[pet].action) heroAction.firstChild.nodeValue = pets[pet].action + " ";
     heroSprite.wrapper.classList.remove("enter");
     requestAnimationFrame(() => heroSprite.wrapper.classList.add("enter"));
     void heroSprite.play(pets[pet].greeting);
@@ -141,18 +152,8 @@ heroAction.addEventListener("click", () => void heroSprite.play(pets[heroSprite.
 
 let heroVisible = false;
 if ("IntersectionObserver" in window) {
-  let firstLook = true;
   new IntersectionObserver(([entry]) => {
     heroVisible = entry.isIntersecting;
-    if (!heroVisible || !firstLook) return;
-    firstLook = false;
-    if (!reducedMotion.matches) {
-      setTimeout(() => {
-        if (heroVisible && !document.hidden && heroSprite.pet === "coral" && heroSprite.canvas.hidden) {
-          void heroSprite.play(pets.coral.greeting);
-        }
-      }, 750);
-    }
   }, { threshold: .25 }).observe(hero);
 }
 setInterval(() => {

@@ -20,7 +20,6 @@
   <meta name="twitter:card" content="summary">
   <title>几喔 rimkin · Windows 和 macOS 免费桌宠下载</title>
   <link rel="icon" href="assets/rimkin-icon.png" type="image/png">
-  <link rel="preload" as="image" href="assets/pet-studio.webp">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
     {
@@ -70,23 +69,25 @@
         </div>
       </div>
 
-      <figure class="hero-scene" data-pet="coral">
+      <figure class="hero-scene" data-pet="berry">
         <div class="studio-glow" aria-hidden="true"></div>
         <div class="cover-top">
-          <span id="cover-label">奶牛猫 Moo</span>
-          <button class="stage-replay" type="button" id="hero-action">敲两下 <span aria-hidden="true">↻</span></button>
+          <span id="cover-label">莓果粉猫 Berry Cat</span>
+          <a class="stage-replay" href="berry-cat/" id="hero-profile">认识莓果粉猫 <span aria-hidden="true">↗</span></a>
+          <button class="stage-replay" type="button" id="hero-action" hidden>敲两下 <span aria-hidden="true">↻</span></button>
         </div>
         <div class="cover-floor" aria-hidden="true"></div>
         <div class="cover-actor" id="hero-actor" aria-hidden="true">
-          <img src="assets/moo.png" width="354" height="344" alt="" fetchpriority="high" draggable="false">
+          <img src="assets/berry-cat.png" width="462" height="461" alt="" fetchpriority="high" draggable="false">
           <canvas hidden></canvas>
         </div>
         <figcaption class="cover-bottom">
-          <span id="cover-caption">面无表情，爪子很忙。</span>
+          <span id="cover-caption">你的甜甜桌面小伙伴。</span>
           <div class="cover-picks" role="group" aria-label="首页展示桌宠">
+            <button type="button" data-hero="berry" aria-label="展示莓果粉猫 Berry Cat" aria-pressed="true"><img src="assets/berry-cat.png" alt="" draggable="false"></button>
+            <button type="button" data-hero="coral" aria-label="展示奶牛猫 Moo" aria-pressed="false"><img src="assets/moo.png" alt="" draggable="false"></button>
             <button type="button" data-hero="lituan" aria-label="展示栗团" aria-pressed="false"><img src="assets/lituan.webp" alt="" draggable="false"></button>
             <button type="button" data-hero="xiaozhen" aria-label="展示小榛" aria-pressed="false"><img src="assets/xiaozhen.webp" alt="" draggable="false"></button>
-            <button type="button" data-hero="coral" aria-label="展示奶牛猫 Moo" aria-pressed="true"><img src="assets/moo.png" alt="" draggable="false"></button>
           </div>
         </figcaption>
       </figure>
@@ -105,6 +106,18 @@
             <p>你的甜甜桌面小伙伴。你敲键，它也敲，摸摸头还会喵一声。</p>
             <a class="text-link" href="berry-cat/">认识莓果粉猫 <span aria-hidden="true">↗</span></a>
           </article>
+          <article class="pet-card" data-pet="curly">
+            <div class="portrait"><img src="assets/curly.png" alt="毛线小羊卷卷 Curly 抱着手、翘着腿" width="432" height="540" loading="lazy" draggable="false"></div>
+            <div class="pet-heading"><h3>卷卷 <span lang="en">Curly</span></h3></div>
+            <p>一身卷毛，一脸悠闲。你停下打字，它就歇一会儿。</p>
+            <a class="text-link" href="curly/">认识卷卷 <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="pet-card" data-pet="hoppi">
+            <div class="portrait"><img src="assets/hoppi.png" alt="小老鼠跳豆 Hoppi 靠在键盘边" width="612" height="384" loading="lazy" draggable="false"></div>
+            <div class="pet-heading"><h3>跳豆 <span lang="en">Hoppi</span></h3></div>
+            <p>小小一只，打字全靠蹦。动鼠标时，它还会翻个跟斗。</p>
+            <a class="text-link" href="hoppi/">认识跳豆 <span aria-hidden="true">↗</span></a>
+          </article>
           <article class="pet-card" data-pet="lituan">
             <div class="portrait"><img src="assets/lituan.webp" alt="栗团，像素橘猫" loading="lazy" draggable="false"></div>
             <div class="pet-heading"><h3><a href="lituan/">栗团 <span lang="en">Lituan</span></a></h3></div>
@@ -122,18 +135,6 @@
             <div class="pet-heading"><h3><a href="moo/">奶牛猫 <span lang="en">Moo</span></a></h3></div>
             <p>小小一只猫，脾气倒不小。你打字，它敲爪。</p>
             <a class="text-link" href="#play" data-try="coral">和它一起打字 <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="pet-card" data-pet="hoppi">
-            <div class="portrait"><img src="assets/hoppi.png" alt="小老鼠跳豆 Hoppi 靠在键盘边" width="612" height="384" loading="lazy" draggable="false"></div>
-            <div class="pet-heading"><h3>跳豆 <span lang="en">Hoppi</span></h3></div>
-            <p>小小一只，打字全靠蹦。动鼠标时，它还会翻个跟斗。</p>
-            <a class="text-link" href="hoppi/">认识跳豆 <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="pet-card" data-pet="curly">
-            <div class="portrait"><img src="assets/curly.png" alt="毛线小羊卷卷 Curly 抱着手、翘着腿" width="432" height="540" loading="lazy" draggable="false"></div>
-            <div class="pet-heading"><h3>卷卷 <span lang="en">Curly</span></h3></div>
-            <p>一身卷毛，一脸悠闲。你停下打字，它就歇一会儿。</p>
-            <a class="text-link" href="curly/">认识卷卷 <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </div>
