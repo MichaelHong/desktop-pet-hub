@@ -1,8 +1,10 @@
-# 几喔
+# 几喔 rimkin · Windows 和 macOS 免费桌宠
 
 [English](README.en.md)
 
-几喔是 Windows 和 macOS 上的免费桌宠应用。想找个搭子一起打字，摸摸猫头，或者给小狗扔个球，打开几喔选一只就行。六只桌宠和内置皮肤都可以免费使用。
+几喔（rimkin）是 Windows 和 macOS 上的免费桌宠应用。莓果粉猫 Berry Cat 会陪你打字、跟着光标看，奶牛猫 Moo 会一边敲键盘一边伸爪够鼠标。跳豆 Hoppi、卷卷 Curly、栗团和小榛也是几喔里的桌宠。
+
+[几喔官网下载](https://michaelhong.github.io/desktop-pet-hub/) · [认识莓果粉猫 Berry Cat](https://michaelhong.github.io/desktop-pet-hub/berry-cat/)
 
 ## 下载 v0.1.3 公开测试版
 
@@ -15,12 +17,12 @@
 
 | 桌宠 | 它会做什么 |
 | --- | --- |
-| 跳豆 Hoppi | 小小一只，打字全靠蹦。你用鼠标时，它会翻到鼠标上，脚下一滑又努力站稳。敲键时，它翻回键盘。 |
-| 莓果粉猫 | 青柠绿眼睛跟着光标转。你按下的键会亮起来，摸摸头还会喵一声。 |
-| 大橘猫 | 一边敲键盘，一边用爪子去够鼠标。困了会放下尾巴打盹。 |
-| 卷卷 Curly | 一身卷毛，一脸悠闲。你打字时它跟着敲，你停下，它就翘着腿歇一会儿。 |
-| 栗团 | 一只会在桌面上散步的像素橘猫。它喜欢打盹，也喜欢被摸头。 |
-| 小榛 | 一只看起来很酷的小腊肠犬。把玩具扔出去，它会追过去，开心时就摇尾巴。 |
+| [跳豆 Hoppi](https://michaelhong.github.io/desktop-pet-hub/hoppi/) | 小小一只，打字全靠蹦。你用鼠标时，它会翻到鼠标上，脚下一滑又努力站稳。敲键时，它翻回键盘。 |
+| [莓果粉猫 Berry Cat](https://michaelhong.github.io/desktop-pet-hub/berry-cat/) | 你的甜甜桌面小伙伴。青柠绿眼睛跟着光标转。按下的键会亮起来，摸摸头还会喵一声。 |
+| [奶牛猫 Moo](https://michaelhong.github.io/desktop-pet-hub/moo/) | 小小一只猫，脾气倒不小。一边敲键盘，一边伸爪去够鼠标。困了会放下尾巴打盹。 |
+| [卷卷 Curly](https://michaelhong.github.io/desktop-pet-hub/curly/) | 一身卷毛，一脸悠闲。你打字时它跟着敲，你停下，它就翘着腿歇一会儿。 |
+| [栗团 Lituan](https://michaelhong.github.io/desktop-pet-hub/lituan/) | 一只会在桌面上散步的像素橘猫。它喜欢打盹，也喜欢被摸头。 |
+| [小榛 Xiaozhen](https://michaelhong.github.io/desktop-pet-hub/xiaozhen/) | 一只看起来很酷的小腊肠犬。把玩具扔出去，它会追过去，开心时就摇尾巴。 |
 
 ## 安装与开始
 

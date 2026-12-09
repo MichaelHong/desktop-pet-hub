@@ -1,8 +1,10 @@
-# rimkin
+# rimkin · Free Desktop Pets for Windows and macOS
 
 [简体中文](README.md)
 
-rimkin is a free desktop pet app for Windows and macOS. Pick a companion to type with, pet a cat, or throw a toy for a dog. All six pets and their bundled skins are free.
+rimkin (几喔) is a free desktop pet app for Windows and macOS. Type with Berry Cat, watch Moo reach for the mouse, or toss a toy for Xiaozhen the dachshund. All six pets and their bundled skins are free.
+
+[Download rimkin](https://michaelhong.github.io/desktop-pet-hub/en/) · [Meet Berry Cat](https://michaelhong.github.io/desktop-pet-hub/en/berry-cat/)
 
 ## Download the v0.1.3 public beta
 
@@ -15,12 +17,12 @@ rimkin is a free desktop pet app for Windows and macOS. Pick a companion to type
 
 | Pet | What they do |
 | --- | --- |
-| Hoppi | Tiny mouse. Types one hop at a time. Move your mouse and Hoppi flips onto it and scrambles to keep his balance. Press a key and he flips back. |
-| Berry Cat | Those lime-green eyes follow your pointer. Press a key to light it up, or pet the cat for a meow. |
-| Ginger Cat | Types along and reaches for the mouse. When it gets sleepy, its tail drops and it dozes off. |
-| Curly | All curls. No rush. Curly types when you do, then crosses a leg and takes a break when you stop. |
-| Lituan | A pixel cat who strolls around your desktop, takes naps, and likes head scratches. |
-| Xiaozhen | A cool little dachshund who chases toys you throw and wags when excited. |
+| [Hoppi](https://michaelhong.github.io/desktop-pet-hub/en/hoppi/) | Tiny mouse. Types one hop at a time. Move your mouse and Hoppi flips onto it and scrambles to keep his balance. Press a key and he flips back. |
+| [Berry Cat](https://michaelhong.github.io/desktop-pet-hub/en/berry-cat/) | Berry — Your sweet little desk companion. Those lime-green eyes follow your pointer. Press a key to light it up, or pet Berry for a meow. |
+| [Moo](https://michaelhong.github.io/desktop-pet-hub/en/moo/) | Moo — A little cat with a lot of attitude. Moo types along and reaches for the mouse. When Moo gets sleepy, that tail drops and a nap follows. |
+| [Curly](https://michaelhong.github.io/desktop-pet-hub/en/curly/) | All curls. No rush. Curly types when you do, then crosses a leg and takes a break when you stop. |
+| [Lituan](https://michaelhong.github.io/desktop-pet-hub/en/lituan/) | A pixel cat who strolls around your desktop, takes naps, and likes head scratches. |
+| [Xiaozhen](https://michaelhong.github.io/desktop-pet-hub/en/xiaozhen/) | A cool little dachshund who chases toys you throw and wags when excited. |
 
 ## Install and get started
 

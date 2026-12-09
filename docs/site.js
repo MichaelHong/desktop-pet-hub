@@ -22,18 +22,20 @@ const pets = {
     target: "给小榛扔球"
   },
   coral: {
-    name: "珊瑚红猫",
+    name: "奶牛猫 Moo",
     caption: "面无表情，爪子很忙。",
     action: "敲两下",
-    size: [460, 435],
+    size: [354, 344],
     idle: [[3, 125]],
     greeting: [[1, 100], [0, 92], [2, 100], [0, 85], [1, 105]],
     hint: "在输入框里打字，它会跟着节奏敲爪。",
-    target: "让珊瑚红猫敲一下"
+    target: "让奶牛猫 Moo 敲一下"
   }
 };
 
-const asset = (pet, demo = false) => "assets/" + pet + (demo ? "-demo" : "") + ".webp";
+const asset = (pet, demo = false) => pet === "coral"
+  ? "assets/moo" + (demo ? "-demo.webp" : ".png")
+  : "assets/" + pet + (demo ? "-demo" : "") + ".webp";
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const sheetCache = new Map();
 
@@ -285,39 +287,6 @@ field.addEventListener("keydown", (event) => {
 field.addEventListener("blur", () => { field.value = ""; });
 document.querySelector("#typing-demo").addEventListener("click", () => {
   cancelTypingDemo();
-  hint.textContent = "珊瑚红猫开始敲爪，你也可以在输入框里试试。";
+  hint.textContent = "Moo 开始敲爪，你也可以在输入框里试试。";
   typingDemo = [0, 300, 605, 780, 955].map((delay) => setTimeout(tapPaw, delay));
 });
-
-async function checkRelease() {
-  const repository = "MichaelHong/desktop-pet-hub";
-  try {
-    const response = await fetch("https://api.github.com/repos/" + repository + "/releases/latest", {
-      headers: { Accept: "application/vnd.github+json" }
-    });
-    if (!response.ok) return;
-    const release = await response.json();
-    if (release.draft || release.prerelease || !Array.isArray(release.assets) ||
-        typeof release.tag_name !== "string") return;
-    const version = release.tag_name.replace(/^v/, "");
-    if (!/^\d+\.\d+\.\d+$/.test(version)) return;
-    for (const [platform, suffix, label] of [
-      ["windows", "Windows-x64.exe", "Windows"],
-      ["macos", "macOS-universal.zip", "macOS"],
-    ]) {
-      const asset = release.assets.find(item => item.name === "DesktopPetHub-" + version + "-" + suffix &&
-        item.browser_download_url === "https://github.com/" + repository + "/releases/download/" + release.tag_name + "/" + item.name);
-      if (!asset) continue;
-      const panel = document.querySelector('[data-platform="' + platform + '"]');
-      const status = panel.querySelector(".release-state");
-      status.classList.add("ready");
-      status.lastChild.textContent = " " + release.tag_name + " 已发布";
-      const link = panel.querySelector("a");
-      link.href = asset.browser_download_url;
-      link.firstChild.nodeValue = "下载 " + label + " 版 ";
-    }
-  } catch {
-    // Keep the bundled download links if the GitHub API is unavailable.
-  }
-}
-void checkRelease();
